@@ -1,0 +1,11 @@
+requests>=2.31
+pynput>=1.7.6
+psutil>=5.9
+pystray>=0.19.5
+Pillow>=10.0
+mss>=9.0
+keyring>=24.0
+pyinstaller>=6.0
+# macOS only (active window + idle time):
+pyobjc-framework-Cocoa>=10.0; sys_platform == "darwin"
+pyobjc-framework-Quartz>=10.0; sys_platform == "darwin"
